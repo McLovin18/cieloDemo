@@ -49,7 +49,7 @@ export default function Home() {
     return (
       <div className="min-h-screen bg-gradient-to-br from-blue-50 via-cyan-50 to-teal-50 flex items-center justify-center">
         <main className="text-center max-w-2xl px-6">
-          <div className="text-6xl mb-6">💧</div>
+          <img src="/logo-cielo1.webp" alt="" />
           <h1 className="text-4xl font-bold text-gray-800 mb-4">
             Agua Cielo Promociones
           </h1>
@@ -76,10 +76,11 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 py-20">
           {/* Hero Section */}
           <section className="text-center mb-20">
-            <div className="text-8xl mb-8 animate-bounce">💧</div>
-            <h1 className="text-5xl md:text-6xl font-bold text-gray-800 mb-6">
-              Agua Cielo
-            </h1>
+           <img
+  className="w-1/4 mx-auto object-contain"
+  src="/logo-cielo1.webp"
+  alt="Logo"
+/>
             <p className="text-2xl text-gray-600 mb-4">
               Plataforma de Promociones para Tenderos
             </p>
@@ -101,7 +102,7 @@ export default function Home() {
             <div className="bg-white rounded-lg shadow-lg p-8 hover:shadow-xl transition">
               <div className="text-4xl mb-4">📸</div>
               <h3 className="text-xl font-bold text-gray-800 mb-2">
-                OCR Inteligente
+                Escaneo de facturas
               </h3>
               <p className="text-gray-600">
                 Sube fotos de facturas y nuestro ChatBot detecta automáticamente

@@ -24,8 +24,7 @@ export default function Navbar({
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2 font-bold text-xl hover:opacity-80 transition">
-            <span className="text-2xl">💧</span>
-            <span className="hidden sm:inline">Agua Cielo</span>
+            <img className="h-12 w-36" src="/logo-cielo1.webp" alt="" />
           </Link>
 
           {/* Desktop Navigation */}
