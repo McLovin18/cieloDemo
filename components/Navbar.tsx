@@ -28,7 +28,7 @@ export default function Navbar({
             className="flex items-center h-16 overflow-hidden"
           >
             <img
-              className="h-12 w-auto -mt-10 object-contain"
+              className="h-12 w-auto object-contain"
               src="/logoA.png"
               alt="AJE Logo"
             />
