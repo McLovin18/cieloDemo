@@ -23,10 +23,16 @@ export default function Navbar({
       <div className="max-w-7xl mx-auto px-4">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-2 font-bold text-xl hover:opacity-80 transition">
-            <img className="h-12 w-36" src="/logo-cielo1.webp" alt="" />
+          <Link
+            href="/"
+            className="flex items-center h-16 overflow-hidden"
+          >
+            <img
+              className="h-12 w-auto -mt-10 object-contain"
+              src="/logoA.png"
+              alt="AJE Logo"
+            />
           </Link>
-
           {/* Desktop Navigation */}
           {isAuthenticated ? (
             <div className="hidden md:flex gap-6 items-center">
